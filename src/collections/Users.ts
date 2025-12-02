@@ -7,7 +7,17 @@ export const Users: CollectionConfig = {
   },
   auth: true,
   fields: [
-    // Email added by default
-    // Add more fields as needed
+    {
+      name: 'name',
+      label: 'Nome',
+      type: 'text',
+      defaultValue: '',
+      required: true,
+    },
+    {
+      name: 'age',
+      label: 'Idade',
+      type: 'number',
+    },
   ],
 }
